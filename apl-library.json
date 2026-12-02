@@ -1,0 +1,20 @@
+{
+  "name": "respx",
+  "package": "respx",
+  "version": "1.0.0",
+  "title": "مكتبة respx — محاكاة httpx للغة APL",
+  "description": "محاكاة httpx. كلمات عربية للغة APL تلف حزمة respx.",
+  "entry": "respx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "respx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "respx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-respx"
+}
