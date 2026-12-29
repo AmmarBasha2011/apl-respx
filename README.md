@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة respx للغة APL
 
 محاكاة httpx. كلمات عربية للغة APL تلف حزمة Python الحقيقية `respx`.
